@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.DS_Store
+npm-debug.log*
+vite.svg
+backend/node_modules
+frontend/node_modules
+backend/.env
+frontend/.env
